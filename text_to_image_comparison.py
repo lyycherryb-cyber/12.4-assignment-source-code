@@ -9,7 +9,7 @@ import transformers
 from diffusers import DDIMScheduler, StableDiffusionPipeline
 from PIL import Image, ImageDraw, ImageFont
 
-# 提交自己的实验时，改成你自己写的一句提示词。
+
 PROMPT = "A cute fluffy little brown bear with a soft sky-blue knitted scarf, color priority, sits on a stone windowsill at Shanghai Bund, watching sunset over Huangpu River, Lujiazui skyline, warm golden glow, storybook illustration, soft rim light, cozy, shallow depth of field."
 MODEL_ID = "stable-diffusion-v1-5/stable-diffusion-v1-5"
 SEED = 42
